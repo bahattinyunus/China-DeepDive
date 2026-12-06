@@ -160,3 +160,7 @@ Bu merkez, topluluk desteğiyle büyür. Çin'in karmaşıklığını çözmemiz
 <div align="center">
     <p><i>"Kızıl Ejder'in kodlarını çözüyoruz, her seferinde bir blok."</i></p>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
