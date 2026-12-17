@@ -70,7 +70,7 @@ Bu repo, sadece bir bilgi deposu değil, Çin'in çok katmanlı gerçekliğini "
 
 ---
 
-## � Modern Çin'in Yapısal Mantığı: Dikey Entegrasyon Modeli
+## • Modern Çin'in Yapısal Mantığı: Dikey Entegrasyon Modeli
 
 Aşağıdaki diyagram, Çin'in toplumsal, teknolojik ve ekonomik işleyişindeki "dikey entegrasyonu" temsil eder. Bu model, Batı'nın "yatay" (checks and balances) sisteminden radikal bir farklılaşmayı gösterir: Her katman, bir üst katmanın stratejik hedeflerine doğrudan hizmet eder ve geri bildirim döngüleri merkezi otorite tarafından optimize edilir. Bu yapı, merkeziyetçi kontrolü, verimliliği ve stratejik uyumu maksimize etmeyi hedefler.
 
@@ -129,7 +129,7 @@ Boeing-Airbus düopolüne C919 yanıtı ve enerji depolamada "Katı Hal" (SSB) d
 
 ---
 
-## � Grafen ve İleri Malzemeler (Graphene & Advanced Materials)
+## • Grafen ve İleri Malzemeler (Graphene & Advanced Materials)
 - **Stratejik Önemi:** Grafen, süper iletkenlik, mekanik dayanıklılık ve termal özellikleriyle Çin'in nano‑malzeme liderliğini pekiştiriyor. 2025‑2030 hedefi, grafen tabanlı elektronik ve enerji depolama sistemlerini ölçeklendirmek.
 - **Uygulama Alanları:** Yüksek hızlı veri iletimi, hafif kompozit yapılar, enerji depolama (süperkapasitörler) ve tıbbi sensörler.
 
@@ -151,7 +151,7 @@ Boeing-Airbus düopolüne C919 yanıtı ve enerji depolamada "Katı Hal" (SSB) d
 
 ---
 
-## �🚀 Katkıda Bulunun
+## •🚀 Katkıda Bulunun
 
 Bu merkez, topluluk desteğiyle büyür. Çin'in karmaşıklığını çözmemize yardım etmek için `CONTRIBUTING.md` dosyasını inceleyin.
 
